@@ -42,6 +42,9 @@ permalink: /weeks/week-16/
 
 如果作品有特定操作方式、路徑或時間條件，請在此說明。
 
+![watch]({{ '/assets/田野感知與創作期末.png' | relative_url }})
+
+
 ## DOCUMENTATION｜作品紀錄
 
 放入能夠理解作品空間、尺度、材料與互動關係的圖片。
