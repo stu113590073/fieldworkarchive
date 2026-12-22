@@ -49,6 +49,12 @@ permalink: /weeks/week-16/
 
 放入能夠理解作品空間、尺度、材料與互動關係的圖片。
 
+![watch]({{ '/assets/IMG_5366.jpeg' | relative_url }})
+![watch]({{ '/assets/IMG_5368.jpeg' | relative_url }})
+![watch]({{ '/assets/IMG_5369.jpeg' | relative_url }})
+![watch]({{ '/assets/IMG_5371.jpeg' | relative_url }})
+
+
 建議包含：
 
 1. 作品全景
